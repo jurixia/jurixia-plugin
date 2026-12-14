@@ -1,0 +1,18 @@
+{
+  "name": "jurixia",
+  "displayName": "Jurixia",
+  "description": "Swedish and EU legal intelligence for AI agents: dated statutes, amendments, preparatory works, case law, and citation validation via Jurixia MCP.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Look up the exact current wording of Sambolagen 3 § and 9 § and check if any amendments are pending",
+    "Search Swedish Supreme Court (NJA) rulings and preparatory works on sakliga skäl under LAS 7 §",
+    "Validate all Swedish statutory citations in this memo to verify none have been amended or repealed"
+  ],
+  "author": {
+    "name": "Jurixia",
+    "url": "https://jurixia.com"
+  },
+  "homepage": "https://jurixia.com/ai",
+  "repository": "https://github.com/xiaohan-gif/jurixia-plugin"
+}

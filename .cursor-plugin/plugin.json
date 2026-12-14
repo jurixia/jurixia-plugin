@@ -1,0 +1,16 @@
+{
+  "name": "jurixia",
+  "displayName": "Jurixia",
+  "version": "1.0.0",
+  "description": "Swedish and EU legal intelligence for AI agents: dated statutes, amendments, preparatory works, case law, and citation validation via Jurixia MCP.",
+  "author": {
+    "name": "Jurixia",
+    "url": "https://jurixia.com"
+  },
+  "skills": "./skills/",
+  "mcpServers": {
+    "jurixia": {
+      "url": "https://jurixia.com/mcp"
+    }
+  }
+}

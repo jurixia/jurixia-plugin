@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.jurixia/jurixia",
+  "title": "Jurixia",
+  "description": "Swedish and EU legal intelligence via Streamable HTTP MCP: dated statute wording, amendments, preparatory works, Swedish & EU case law, and citation validation.",
+  "repository": {
+    "url": "https://github.com/xiaohan-gif/jurixia-plugin",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jurixia.com/mcp"
+    }
+  ]
+}
