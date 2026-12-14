@@ -8,6 +8,7 @@
   },
   "homepage": "https://jurixia.com/ai",
   "repository": "https://github.com/xiaohan-gif/jurixia-plugin",
+  "license": "MIT",
   "keywords": [
     "swedish-law",
     "eu-law",

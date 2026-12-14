@@ -3,6 +3,7 @@
   "displayName": "Jurixia",
   "version": "1.0.0",
   "description": "Swedish and EU legal intelligence for AI agents: dated statutes, amendments, preparatory works, case law, and citation validation via Jurixia MCP.",
+  "license": "MIT",
   "author": {
     "name": "By Attractors AB",
     "url": "https://jurixia.com"
