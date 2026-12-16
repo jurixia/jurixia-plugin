@@ -1,7 +1,7 @@
 {
   "name": "jurixia",
   "displayName": "Jurixia",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Swedish and EU legal intelligence for AI agents: dated statutes, amendments, preparatory works, case law, and citation validation via Jurixia MCP.",
   "license": "MIT",
   "author": {

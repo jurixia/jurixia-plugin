@@ -1,12 +1,12 @@
 {
   "name": "jurixia",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Swedish and EU legal intelligence for AI agents: dated statutes, amendments, preparatory works, case law, and citation validation via Jurixia MCP.",
   "author": {
     "name": "By Attractors AB",
     "url": "https://jurixia.com"
   },
-  "homepage": "https://jurixia.com/ai",
+  "homepage": "https://jurixia.com/ai?lang=en",
   "repository": "https://github.com/xiaohan-gif/jurixia-plugin",
   "license": "MIT",
   "keywords": [
@@ -16,5 +16,10 @@
     "compliance",
     "mcp"
   ],
-  "skills": "./skills/"
+  "skills": "./skills/",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://jurixia.com/ai?lang=en",
+  "supportUrl": "https://jurixia.com/ai?lang=en#fel",
+  "privacyPolicyUrl": "https://jurixia.com/integritet?lang=en",
+  "termsOfServiceUrl": "https://jurixia.com/villkor?lang=en"
 }

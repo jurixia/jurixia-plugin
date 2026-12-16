@@ -1,13 +1,23 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.xiaohan-gif/jurixia",
+  "name": "com.jurixia/jurixia",
   "title": "Jurixia",
-  "description": "Swedish and EU legal intelligence via Streamable HTTP MCP: dated statute wording, amendments, preparatory works, Swedish & EU case law, and citation validation.",
+  "description": "Swedish and EU law for AI agents: dated statute wording, case law, bills and citation checks.",
+  "version": "1.0.1",
+  "websiteUrl": "https://jurixia.com/ai?lang=en",
+  "icons": [
+    {
+      "src": "https://jurixia.com/favicon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/xiaohan-gif/jurixia-plugin",
     "source": "github"
   },
-  "version": "1.0.0",
   "remotes": [
     {
       "type": "streamable-http",
