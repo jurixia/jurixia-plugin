@@ -1,6 +1,8 @@
 {
-  "jurixia": {
-    "type": "http",
-    "url": "https://jurixia.com/mcp"
+  "mcpServers": {
+    "jurixia": {
+      "type": "http",
+      "url": "https://jurixia.com/mcp"
+    }
   }
 }

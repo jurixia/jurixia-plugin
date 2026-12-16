@@ -1,0 +1,14 @@
+{
+  "name": "jurixia",
+  "owner": {
+    "name": "By Attractors AB",
+    "email": "info@jurixia.com"
+  },
+  "plugins": [
+    {
+      "name": "jurixia",
+      "source": "./",
+      "description": "Swedish and EU legal intelligence for AI agents: dated statutes, amendments, preparatory works, case law, and citation validation via Jurixia MCP."
+    }
+  ]
+}
